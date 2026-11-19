@@ -18,6 +18,8 @@ Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "23_Opakovani", "23_Opakovan
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "33_Cykly", "33_Cykly\33_Cykly.csproj", "{437D08C3-AF1B-457E-9270-814ECDFDB714}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "35_CyklyFor", "35_CyklyFor\35_CyklyFor.csproj", "{47F0972B-C31E-4E78-A71D-92F83B4D76A3}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -60,5 +62,9 @@ Global
 		{437D08C3-AF1B-457E-9270-814ECDFDB714}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{437D08C3-AF1B-457E-9270-814ECDFDB714}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{437D08C3-AF1B-457E-9270-814ECDFDB714}.Release|Any CPU.Build.0 = Release|Any CPU
+		{47F0972B-C31E-4E78-A71D-92F83B4D76A3}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{47F0972B-C31E-4E78-A71D-92F83B4D76A3}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{47F0972B-C31E-4E78-A71D-92F83B4D76A3}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{47F0972B-C31E-4E78-A71D-92F83B4D76A3}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 EndGlobal
