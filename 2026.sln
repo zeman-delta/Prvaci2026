@@ -20,6 +20,10 @@ Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "33_Cykly", "33_Cykly\33_Cyk
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "35_CyklyFor", "35_CyklyFor\35_CyklyFor.csproj", "{47F0972B-C31E-4E78-A71D-92F83B4D76A3}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "PoleTajne", "PoleTajne\PoleTajne.csproj", "{B2C046DD-B850-470B-BBF5-E6643F4BC2C3}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "43_Pole", "43_Pole\43_Pole.csproj", "{A7AD7DBB-8E23-4563-81E7-0B7DA525C97A}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -66,5 +70,13 @@ Global
 		{47F0972B-C31E-4E78-A71D-92F83B4D76A3}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{47F0972B-C31E-4E78-A71D-92F83B4D76A3}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{47F0972B-C31E-4E78-A71D-92F83B4D76A3}.Release|Any CPU.Build.0 = Release|Any CPU
+		{B2C046DD-B850-470B-BBF5-E6643F4BC2C3}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B2C046DD-B850-470B-BBF5-E6643F4BC2C3}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B2C046DD-B850-470B-BBF5-E6643F4BC2C3}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B2C046DD-B850-470B-BBF5-E6643F4BC2C3}.Release|Any CPU.Build.0 = Release|Any CPU
+		{A7AD7DBB-8E23-4563-81E7-0B7DA525C97A}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A7AD7DBB-8E23-4563-81E7-0B7DA525C97A}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A7AD7DBB-8E23-4563-81E7-0B7DA525C97A}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A7AD7DBB-8E23-4563-81E7-0B7DA525C97A}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 EndGlobal
